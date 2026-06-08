@@ -1,4 +1,4 @@
-# MLOps Batch Signal Job : Primetrade.ai Round-0
+# MLOps Batch Signal Job : Primetrade.ai 
 
 This is my submission for the Round-0 technical assessment. The task was to build a small but production-ready MLOps pipeline in Python that reads OHLCV stock/crypto data, computes a rolling mean signal, and outputs structured metrics, all inside Docker.
 
